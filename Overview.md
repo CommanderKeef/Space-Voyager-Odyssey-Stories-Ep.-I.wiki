@@ -1,1 +1,5 @@
-Lorum Ipsum
+Space Voyager Odyssey - Stories: Ep. I is an action-adventure FPS based in a fictional mysterious alternate universe filled with different lifeforms, conquest and adventure.
+
+In this episode, the player controls a scout operative from Earth sent to an unknown planet to gather information and if possible establish an uplink to Sol satellites. Upon entering the planet's atmosphere, you and your squadmates' ships are struck by a mysterious force which results in a crash landing. You awake to see no sign of your squad anywhere, and what seems to be some sort of outpost glowing in the distance...
+
+This game is intended as a prototype "pilot episode" of sorts to showcase a much grander concept based on a remarkably consistent dreamworld visited by the main developer during highly vivid and at times lucid dream sequences. The main features are hardcore-esque FPS combat, exploration and player-driven narrative.
